@@ -1,32 +1,42 @@
-## Hey! I'm Matheus Fernandes 👋
+## Olá! Eu sou o Matheus das Neves 👋
 
-**Computer Engineering Student @ UnB** | 6G Researcher | Telecommunications Enthusiast
+**Estudante de Engenharia de Computação na UnB** | Desenvolvedor de Software | Pesquisador em 6G
 
-Focused on **next-generation wireless communications (6G)** and **physical/data link layer engineering**. My work involves spectrum coexistence analysis, digital modulation schemes, and simulations for scenarios between Mobile Communication Systems.
+Sou **desenvolvedor de software** e também pesquiso **comunicações sem fio de próxima geração (6G)**, especialmente coexistência espectral. Desenvolvo aplicações web, simuladores e software de baixo nível.
 
-### 🔬 Research & Technical Focus
+### 💼 O que eu faço
 
-- **6G & Mobile Communications**: Spectrum sharing, interference analysis between IMT systems and Non-Terrestrial Networks using SHARC simulator
-- **Physical & Data Link Layers**: Digital and carrier modulations (ASK, FSK, PSK, QAM), error detection/correction, radio propagation modeling
-- **Expanding Horizons**: Interested in developing solutions across upper network layers as well
-- **Software Development**: Experience in systems programming (C++, Python) and web development (React, Next.js, TypeScript)
+- **Desenvolvimento de software**: aplicações web (React, Next.js, TypeScript) e programação de sistemas (C++, Python)
+- **Compartilhamento de espectro em 6G**: análise de interferência entre sistemas IMT e redes não terrestres com o simulador [SHARC](https://github.com/Radio-Spectrum/SHARC)
 
-### 💻 Tech Stack
+### 💻 Tecnologias
 
-**Telecom & Physical Layer**: 4G/5G/6G Systems • Digital Modulations (QAM, PSK, FSK, ASK) • Error Detection/Correction • Radio Propagation • Spectrum Analysis  
-**Programming**: C++ • Python • TypeScript  
-**Infrastructure**: Docker • Cloud Computing • Network Virtualization
-
-### 🎯 Career Goals
-
-- Seeking opportunities in **telecommunications** and **wireless systems engineering** to apply my research and technical skills
-- Advancing work in **6G systems**, spectrum optimization, and physical layer design
-
-### 📫 Get in Touch
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-das-neves-fernandes-74b06a295/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheusnf62@gmail.com)
+- **Telecom**: sistemas 4G/5G/6G, modulação digital, codificação para controle de erros, propagação de rádio, análise de espectro
+- **Programação**: C, C++, Python, TypeScript (React, Next.js)
+- **Infraestrutura**: Docker, computação em nuvem, virtualização de redes
 
 ---
 
-💡 _Exploring repositories that combine telecommunications theory with practical software engineering_
+## Hey! I'm Matheus das Neves 👋
+
+**Computer Engineering Student @ UnB** | Software Developer | 6G Researcher
+
+I'm a **software developer** who also researches **next-generation wireless communications (6G)**, especially spectrum coexistence. I build web applications, simulators and systems-level software.
+
+### 💼 What I Do
+
+- **Software development**: web applications (React, Next.js, TypeScript) and systems programming (C++, Python)
+- **6G spectrum sharing**: interference analysis between IMT systems and Non-Terrestrial Networks using the [SHARC](https://github.com/Radio-Spectrum/SHARC) simulator
+
+### 💻 Tech Stack
+
+- **Telecom**: 4G/5G/6G systems, digital modulation, error control coding, radio propagation, spectrum analysis
+- **Programming**: C, C++, Python, TypeScript (React, Next.js)
+- **Infrastructure**: Docker, cloud computing, network virtualization
+
+---
+
+### 📫 Contato · Get in Touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-das-neves-fernandes-74b06a295/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheusnf62@gmail.com)
